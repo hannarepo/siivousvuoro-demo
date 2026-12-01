@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siivousvuorot: sairauspoissaolon hallinta (minidemo)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Siivousvuorot, pe 4.12.2026</h1>
+    <p>Demo kuvitteellisella datalla. Kokeile merkitsemällä joku työntekijöistä sairaaksi.</p>
+    <button id="reset" class="secondary">Nollaa demo</button>
+  </header>
+  <p id="message" role="status"></p>
+  <main>
+    <div id="shift-list"></div>
+    <aside id="substitute-panel" aria-live="polite"></aside>
+  </main>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
